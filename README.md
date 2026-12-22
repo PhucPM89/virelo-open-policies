@@ -1,6 +1,7 @@
 # Virelo Open Policies — MIT-Licensed ISO 27001, SOC 2, ISO 42001 (AI), HIPAA & GDPR Templates
 
 [![Atlassian Marketplace](https://img.shields.io/badge/Atlassian_Marketplace-Live_Free_%E2%89%A410_Users-0052CC?style=flat-square&logo=atlassian)](https://marketplace.atlassian.com/apps/3348262581/virelo-iso-27001-soc-2-hipaa-gdpr-compliance-engine)
+[![Interactive Demo](https://img.shields.io/badge/Try_Zero--Install_Demo-Live_Sandbox-0B1220?style=flat-square)](https://virelo.tram-chu.online/demo)
 [![License: MIT](https://img.shields.io/badge/License-MIT-047857?style=flat-square)](./LICENSE)
 [![Runs on Atlassian](https://img.shields.io/badge/Architecture-Runs_on_Atlassian_(Zero_Egress)-047857?style=flat-square)](https://virelo.tram-chu.online/security)
 
@@ -32,17 +33,19 @@ See [CROSSWALK_MATRIX.md](./CROSSWALK_MATRIX.md) for all **8 equivalence cluster
 
 Copy-pasting templates gets you started — passing the audit requires **version locks, drift diffs, Segregation of Duties, read attestations, verified Jira evidence, and tamper-proof auditor exports**.
 
-**[Virelo Compliance Engine](https://marketplace.atlassian.com/apps/3348262581/virelo-iso-27001-soc-2-hipaa-gdpr-compliance-engine)** is a **100% Runs on Atlassian (zero external data egress, zero Confluence write scopes)** Forge app offering:
+**[Virelo Compliance Engine (`v2.3.0`)](https://marketplace.atlassian.com/apps/3348262581/virelo-iso-27001-soc-2-hipaa-gdpr-compliance-engine)** is a **100% Runs on Atlassian (zero external data egress, zero Confluence write scopes)** Forge app offering:
 
-- 15-Second Space Audit Readiness & legacy **Comala** migration scanner
+- **15-Second Space Audit Readiness** & legacy **Comala** migration scanner
 - SHA-256 content locking, visual drift diffs & multi-stage SoD approvals
-- **Evidence Integrity Scoring** (`PROVEN` vs empty self-closed `WEAK PROOF` Jira tickets)
-- **6-Vector Adversarial Audit Fire Drill** simulator (runs non-destructively in memory)
-- **Policy-as-Graph Blast Radius** across all 5 compliance frameworks
-- **Ed25519-signed 10-file `.zip` auditor package** + **Inter-Audit Hash Chain** + **100% offline verifier**
+- **Shift-Left `jira:workflowValidator` Release Gate** — blocks Jira `Done / Released` transitions when linked policies drift, controls fail, or remediations are open
+- **Evidence Integrity Scoring & Human-vs-AI SoD** (`PROVEN` vs empty self-closed or bot/AI `WEAK PROOF` tickets per ISO/IEC 42001 A.6.1.2)
+- **6-Vector Adversarial Audit Fire Drill** simulator & **Policy-as-Graph Blast Radius** across all 5 frameworks
+- **Ed25519-signed 10-file `.zip` auditor package** + **signed Inter-Audit Hash Chain (`[Layer 4]` anti-backdating)** + **100% offline verifier**
 - **1-Click Zero-Leak Customer Trust Summary PDF** for SIG/CAIQ security questionnaires
 
-Free forever for up to 10 users (ideal for startups, consultants & vCISOs).
+> **Try before installing:** Launch the **[Zero-Install Interactive Browser Sandbox](https://virelo.tram-chu.online/demo)** (Fire Drill, live WebCrypto Ed25519 + Layer 4 tamper playground, and 1-click InfoSec Approval Brief generator).
+>
+> **Pricing:** Free forever for up to 10 users. First 10 Design Partner teams (11+ seats) can redeem promo code **`NOXQHE`** in Atlassian Site Administration → Promotions for **100% off for 6 months** (valid through March 22, 2027).
 
 ## License
 
